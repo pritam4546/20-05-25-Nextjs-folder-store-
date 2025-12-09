@@ -1,0 +1,1 @@
+Tailwind CSS v4 is in beta. It offers faster builds and better class handling. Try with CDN or npm.

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div
+      class="main w-full min-h-screen bg-gradient-to-br from-pink-200 via-lime-100 via-27% via-cyan-200 to-purple-400" 
+    >
+      <div class="form p-10 text-white">
+        <form action="/create" method="post">
+          <input
+            class="block w-full rounded-md px-5 py-2 bg-zinc-700 hover:bg-zinc-500"
+            type="text"
+            placeholder="Titile gose"
+            name="title"
+            <!-- hover:from-white hover:via-blue-200 hover:to-blue-600 -->
+          />
+          <textarea
+            class="block w-full rounded-md mt-2 px-5 py-2 resize-none bg-zinc-700 hover:bg-zinc-500"
+            placeholder="Write a discriptio"
+            name="details"
+          ></textarea>
+          <input
+            class="mt-2 bg-blue-600 hover:bg-zinc-500 px-5 py-2"
+            type="submit"
+            value="Create Task"
+          />
+        </form>
+      </div>
+      <!-- teaks  -->
+      <div class="tasks flex gap-3 flex-wrap p-10">
+        <% if (files.length > 0) { %> <% files.forEach(function(val) { %>
+        <div
+          class="task w-72 px-3 py-4 rounded-lg bg-gradient-to-br from-white via-blue-100 to-blue-500 text-black hover:scale-105 hover:shadow-lg transition-all duration-300"
+          style="
+            background: linear-gradient(
+              to bottom right,
+              #fcd8cd,
+              #feebf6,
+              #ebd6fb,
+              #687fe5
+            );
+          "
+        >
+          <h1 class="text-zinc-600 hover:text-black Ftext-3xl"><%= val %></h1>
+          <div class="flex w-full justify-between items-center mt-3">
+            <a
+              class="text-blue-500 hover:text-blue-600 inline-block"
+              href="/files/<%= val %>"
+              >Read more...</a
+            >
+            <a class="text-zinc-600 hover:text-black" href="/edit/<%= val %>"
+              >edit</a
+            >
+          </div>
+          <!-- <p><%= val %></p> -->
+        </div>
+        <% }) %> <% } else { %>
+        <h3 class="text-zinc-600">No task yet.</h3>
+        <% } %>
+      </div>
+
+      <div class="tasks flex gap-7 flex-wrap p-10">
+        <div class="task w-72 hidden px-3 py-4 bg-zinc-700 rounded-sm">
+          <h1 class="text-white text-3xl">some task goes</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis
+            quis accusantium autem totam!
+          </p>
+          <a class="text-blue-500 inline-block mt-3" href="">Read more...</a>
+        </div>
+        <div class="task w-72 hidden px-3 py-4 bg-zinc-700 rounded-sm">
+          <h1 class="text-white text-3xl">Fix navbar scroll issue</h1>
+          <p>
+            Navbar sticky property isn't working properly. Investigate CSS rules
+            and position settings.
+          </p>
+          <a class="text-blue-500 inline-block mt-3" href="">Read more...</a>
+        </div>
+
+        <div class="task w-72 hidden px-3 py-4 bg-zinc-700 rounded-sm">
+          <h1 class="text-white text-3xl">Design login page</h1>
+          <p>
+            Create a responsive login form using Tailwind CSS and add basic
+            validation rules.
+          </p>
+          <a class="text-blue-500 inline-block mt-3" href="">Read more...</a>
+        </div>
+
+        <div class="task w-72 hidden px-3 py-4 bg-zinc-700 rounded-sm">
+          <h1 class="text-white text-3xl">Fetch API integration</h1>
+          <p>
+            Connect the frontend with the dummy API and display data in a list
+            format with loading state.
+          </p>
+          <a class="text-blue-500 inline-block mt-3" href="">Read more...</a>
+        </div>
+
+        <div class="task w-72 hidden px-3 py-4 bg-zinc-700 rounded-sm">
+          <h1 class="text-white text-3xl">Create dark mode toggle</h1>
+          <p>
+            Implement a light/dark mode switch using Tailwind’s dark mode
+            utility and localStorage.
+          </p>
+          <a class="text-blue-500 inline-block mt-3" href="">Read more...</a>
+        </div>
+
+        <div class="task w-72 hidden px-3 py-4 bg-zinc-700 rounded-sm">
+          <h1 class="text-white text-3xl">SEO improvements</h1>
+          <p>
+            Add meta tags, Open Graph tags, and check Lighthouse SEO score to
+            improve discoverability.
+          </p>
+          <a class="text-blue-500 inline-block mt-3" href="">Read more...</a>
+        </div>
+
+        <div class="task w-72 hidden px-3 py-4 bg-zinc-700 rounded-sm">
+          <h1 class="text-white text-3xl">Fix mobile layout</h1>
+          <p>
+            Review breakpoints and spacing for mobile devices, especially in
+            header and card components.
+          </p>
+          <a class="text-blue-500 inline-block mt-3" href="">Read more...</a>
+        </div>
+        <!-- <h3 class="text-zinc-600"> no task yet.</h3>   -->
+      </div>
+    </div>
+  </body>
+</html>

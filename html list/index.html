@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Two Section List</title>
+  <style>
+    body {
+      background-color: #121212;
+      font-family: Arial, sans-serif;
+      color: white;
+      padding: 20px;
+    }
+
+    .list-container {
+      background-color: black;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      display: none; /* hidden by default */
+    }
+
+    .list-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 10px;
+      border-bottom: 1px solid #333;
+    }
+
+    .left-section {
+      width: 65%;
+      color: white;
+    }
+
+    .right-section {
+      width: 35%;
+      display: flex;
+      justify-content: space-between;
+      gap: 5px;
+    }
+
+    .right-section button {
+      background-color: red;
+      border: none;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+      flex: 1;
+    }
+
+    .toggle-btn {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #3b82f6;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <button class="toggle-btn" onclick="toggleList()">Show List</button>
+
+  <div class="list-container" id="listBox">
+    <!-- Repeated items -->
+    <div class="list-item">
+      <div class="left-section">usd 1</div>
+      <div class="right-section">
+        <button>Click</button>
+        <button>Click</button>
+      </div>
+    </div>
+
+    <div class="list-item">
+      <div class="left-section">usd 2</div>
+      <div class="right-section">
+        <button>Click</button>
+        <button>Click</button>
+      </div>
+    </div>
+
+    <div class="list-item">
+      <div class="left-section">usd 3</div>
+      <div class="right-section">
+        <button>Click</button>
+        <button>Click</button>
+      </div>
+    </div>
+
+    <div class="list-item">
+      <div class="left-section">usd 4</div>
+      <div class="right-section">
+        <button>Click</button>
+        <button>Click</button>
+      </div>
+    </div>
+
+    <div class="list-item">
+      <div class="left-section">usd 5</div>
+      <div class="right-section">
+        <button>Click</button>
+        <button>Click</button>
+      </div>
+    </div>
+
+    <div class="list-item">
+      <div class="left-section">usd 6</div>
+      <div class="right-section">
+        <button>Click</button>
+        <button>Click</button>
+      </div>
+    </div>
+
+    <div class="list-item">
+      <div class="left-section">usd 7</div>
+      <div class="right-section">
+        <button>Click</button>
+        <button>Click</button>
+      </div>
+    </div>
+
+    <div class="list-item">
+      <div class="left-section">usd 8</div>
+      <div class="right-section">
+        <button>Click</button>
+        <button>Click</button>
+      </div>
+    </div>
+
+    <div class="list-item">
+      <div class="left-section">usd 9</div>
+      <div class="right-section">
+        <button>Click</button>
+        <button>Click</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleList() {
+      const listBox = document.getElementById("listBox");
+      listBox.style.display = listBox.style.display === "none" ? "block" : "none";
+    }
+  </script>
+
+</body>
+</html>

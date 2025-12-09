@@ -1,0 +1,1 @@
+React 19 introduces major changes including a new compiler architecture, improvements in server components, and built-in support for form actions. It's currently in alpha and not yet recommended for production use.

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div
+      class="w-full h-screen bg-zinc-100 text-white p-10 flex items-center justify-center"
+    >
+      <form
+        method="post"
+        action="/login"
+        
+        class="p-5 bg-blue-200 flex flex-col items-start justify-center gap-5 rounded border-2 border-black shadow-[4px_4px_0_black] w-fit"
+      >
+        <div class="text-black font-extrabold text-xl mb-6">
+          Welcome,<br />
+          <span class="text-gray-600 font-semibold text-base "
+            >sign up to continue</span
+          >
+        </div>
+        <% if (error) { %>
+          <p class="text-red-600 font-semibold text-2xl"><%= error %></p>
+        <% } %>
+
+        <input
+          class="w-64 h-10 rounded border-2 border-black bg-[#f5f5dc] shadow-[4px_4px_0_black] text-[15px] font-semibold text-black px-3 focus:outline-none focus:border-blue-500 placeholder:text-gray-600 placeholder:opacity-80"
+          name="email"
+          placeholder="email"
+          type="email"
+        />
+
+        <input
+          class="w-64 h-10 rounded border-2 border-black bg-[#f5f5dc] shadow-[4px_4px_0_black] text-[15px] font-semibold text-black px-3 focus:outline-none focus:border-blue-500 placeholder:text-gray-600 placeholder:opacity-80"
+          name="password"
+          placeholder="password"
+          type="password"
+        />
+
+        <input
+          type="submit"
+          value="login
+          "
+          class="mt-12 mx-auto w-32 h-10 rounded border-2 border-black bg-[#f5f5dc] shadow-[4px_4px_0_black] text-[17px] font-semibold text-black hover:scale-[1.02] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none transition"
+        />
+        <input
+          type="submit"
+          value="sign up"
+          class="mt-1 mx-auto w-32 h-10 rounded border-2 border-black bg-[#f5f5dc] shadow-[4px_4px_0_black] text-[17px] font-semibold text-black hover:scale-[1.02] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none transition"
+        />
+      </form>
+      
+    </div>
+  </body>
+</html>

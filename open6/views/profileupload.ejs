@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="min-h-screen bg-gradient-to-br from-[#0f0c29] via-[#302b63] to-[#24243e] flex items-center justify-center p-6"
+  >
+    <form
+      action="/uplode"
+      method="post"
+      enctype="multipart/form-data"
+      class="w-full max-w-xl bg-white/5 backdrop-blur-lg border border-indigo-600 rounded-3xl shadow-2xl p-10 space-y-6 text-white"
+    >
+      <!-- File Upload -->
+      <label class="block text-sm font-medium text-purple-300"
+        >Profile Picture</label
+      >
+      <input
+        type="file"
+        name="image"
+        class="w-full file:bg-gradient-to-r file:from-blue-500 file:to-indigo-600 file:text-white file:px-4 file:py-2 file:rounded-lg file:border-none text-sm text-gray-300 bg-white/10 rounded-xl border border-indigo-500 focus:outline-none focus:ring-2 focus:ring-purple-600"
+      />
+
+      <!-- Submit Button -->
+      <input
+        type="submit"
+        value="🚀 uplode file"
+        class="w-full mt-6 bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white font-bold text-lg py-3 rounded-2xl shadow-lg shadow-indigo-500/30 hover:shadow-indigo-700/40 transition-transform duration-300 transform hover:scale-105 cursor-pointer"
+      />
+      <!-- <div class="min-h-screen bg-gradient-to-br from-[#0f0c29] via-[#302b63] to-[#24243e] flex items-center justify-center p-6 text-white font-sans"> -->
+
+      <!-- Upload Card -->
+      <div
+        class="relative group bg-white/5 backdrop-blur-xl border border-indigo-600 rounded-3xl shadow-2xl p-10 w-full max-w-md text-white text-center space-y-6"
+      >
+        <h2 class="text-2xl font-bold text-purple-300">👤 Profile Photo</h2>
+
+        <!-- Profile Pic with Hover Upload -->
+        <div
+          class="relative w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-indigo-500 shadow-lg cursor-pointer group"
+        >
+          <!-- Small Circle Display -->
+          <img
+            class="w-full h-full object-cover"
+            src="/images/uploads/<%= user.profilepic %>"
+            alt="Profile"
+          />
+
+          <!-- Hover Popup -->
+          <div
+            class="absolute z-50 top-36 left-1/2 -translate-x-1/2 hidden group-hover:flex flex-col items-center gap-3 bg-zinc-900 border border-indigo-600 p-4 rounded-xl shadow-xl w-72 transition-all backdrop-blur-md"
+          >
+            <!-- Current Pic Preview -->
+            <img
+              src="/images/uploads/<%= user.profilepic %>"
+              alt="Current"
+              class="w-20 h-20 rounded-full object-cover border-2 border-indigo-500"
+            />
+
+            <!-- Upload Form -->
+            <form
+              action="/uploads"
+              method="post"
+              enctype="multipart/form-data"
+              class="w-full space-y-2"
+            >
+              <input
+                type="file"
+                name="image"
+                class="w-full text-white text-sm file:px-3 file:py-1 file:rounded-md file:bg-indigo-600 file:text-white bg-zinc-800 border border-indigo-500 rounded-md"
+              />
+              <button
+                type="submit"
+                class="w-full bg-indigo-600 hover:bg-indigo-700 text-white px-3 py-2 rounded-md text-sm font-semibold"
+              >
+                Upload New Photo
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <p class="text-sm text-purple-200">
+          Hover the photo to upload a new one
+        </p>
+      </div>
+
+      <!-- </div> -->
+    </form>
+  </body>
+</html>
